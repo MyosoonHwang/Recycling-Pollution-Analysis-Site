@@ -1,0 +1,38 @@
+# Virtual environments and local editor state
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+secrets.json
+
+# Runtime uploads and logs
+uploads/
+*.log
+
+# Large trained model artifacts; use Git LFS or release assets if needed
+project_recycling/models/*.h5
+project_recycling/models/*.keras
